@@ -710,14 +710,20 @@ MOSTRAR MÁS TRABAJOS
 }
 
 .show-more-container {
+    grid-column: 1 / -1;
     display: flex;
     justify-content: center;
-    margin-top: 40px;
+    align-items: center;
+    width: 100%;
+    margin-top: 24px;
 }
 
 #showMoreBtn {
     cursor: pointer;
     border: none;
+    width: auto;
+    min-width: 190px;
+    min-height: 48px;
 }
 
 /* ANIMACIÓN PARA LOS TRABAJOS MOSTRADOS */
@@ -725,12 +731,4 @@ MOSTRAR MÁS TRABAJOS
 .extra-work.show:hover {
     transform: translateY(-8px) scale(1.02);
     box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
-}
-/* CENTRAR BOTÓN MOSTRAR MÁS */
-
-.show-more-container {
-    position: relative;
-    left: 50%;
-    transform: translateX(-50%);
-    width: fit-content;
 }

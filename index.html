@@ -3,409 +3,162 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#090b12">
     <title>3D TLN | Impresiones 3D</title>
-
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
-
 <body>
-
-    <!-- BARRA DE NAVEGACIÓN -->
-    <header>
-        <nav class="navbar">
-
-            <a href="#inicio" class="logo">
-
-                <img src="imagen/logo.png" alt="Logo 3D TLN">
-
-                <span class="azul">3D</span>
-                <span>TLN</span>
-
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navegación principal">
+            <a class="brand" href="#inicio" aria-label="3D TLN, inicio">
+                <img src="imagen/logo.png" alt="">
+                <span><span class="brand-mark">3D</span> TLN</span>
             </a>
-
-            <div class="nav-links">
-                <a href="#inicio">Inicio</a>
+            <div class="nav-links" id="navLinks">
                 <a href="#trabajos">Trabajos</a>
                 <a href="#servicios">Servicios</a>
                 <a href="#contacto">Contacto</a>
             </div>
-
+            <a class="nav-contact" href="#contacto">Hablemos de tu idea <span aria-hidden="true">↗</span></a>
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">☰</button>
         </nav>
     </header>
 
-
-    <!-- PORTADA -->
     <main>
-
-        <section id="inicio" class="hero">
-
-            <div class="hero-text">
-
-                <p class="small-title">IMPRESIONES 3D</p>
-
-                <h1>
-                    Damos forma<br>
-                    a tus <span>ideas.</span>
-                </h1>
-
-                <p class="description">
-                    Diseñamos e imprimimos piezas únicas,
-                    personalizadas y hechas a tu medida.
-                </p>
-
-                <div class="hero-buttons">
-
-                    <a href="#trabajos" class="btn primary">
-                        Ver trabajos
-                    </a>
-
-                    <a href="#contacto" class="btn secondary">
-                        Pedir presupuesto
-                    </a>
-
+        <section class="hero container" id="inicio">
+            <div>
+                <p class="eyebrow">Diseño e impresión 3D</p>
+                <h1>Tu idea,<br>hecha <span>objeto.</span></h1>
+                <p class="hero-copy">Diseñamos e imprimimos piezas únicas, personalizadas y hechas a tu medida.</p>
+                <div class="button-row">
+                    <a class="button button-primary" href="#trabajos">Explorar trabajos <span aria-hidden="true">→</span></a>
+                    <a class="button button-quiet" href="#contacto">Pedir presupuesto</a>
                 </div>
-
             </div>
-
-
-            <div class="hero-image">
-            <img src="imagen/lampara-impresa.jpg" alt="Lámpara impresa en 3D encendida" fetchpriority="high">
+            <div class="hero-frame">
+                <img src="imagen/impresora3di.png" alt="Impresora 3D trabajando en una pieza">
+                <div class="hero-caption"><div><small>Del diseño a la impresión</small><b>Tu idea tomando forma</b></div><span class="caption-spark" aria-hidden="true"></span></div>
             </div>
-
         </section>
 
-
-        <!-- TRABAJOS -->
-<section id="trabajos" class="section">
-
-    <div class="section-title">
-
-        <p>ALGUNOS TRABAJOS</p>
-
-        <h2>
-            Lo último que <span>hicimos.</span>
-        </h2>
-
-    </div>
-
-
-    <div class="products">
-
-        <!-- TRABAJO 1 -->
-        <div class="product-card">
-
-            <div class="product-image">
-                <img
-                    src="imagen/3dps5.jpeg"
-                    alt="Figura personalizada"
-                >
+        <section class="benefits" aria-label="Nuestro proceso">
+            <div class="benefit-row container">
+                <div class="benefit"><span class="benefit-icon" aria-hidden="true">✳</span><div><b>Diseño personalizado</b><small>Partimos de lo que necesitás</small></div></div>
+                <div class="benefit"><span class="benefit-icon" aria-hidden="true">▧</span><div><b>Impresión 3D</b><small>Cuidamos cada detalle</small></div></div>
+                <div class="benefit"><span class="benefit-icon" aria-hidden="true">↗</span><div><b>Entrega coordinada</b><small>Lo conversamos con vos</small></div></div>
             </div>
-
-            <h3>Figura personalizada</h3>
-            <p>Impresión 3D</p>
-
-        </div>
-
-
-        <!-- TRABAJO 2 -->
-        <div class="product-card">
-
-            <div class="product-image">
-                <img
-                    src="imagen/accesorio-notebook.jpg"
-                    alt="Accesorio impreso en 3D colocado en una notebook"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-
-            <h3>Accesorio para notebook</h3>
-            <p>Diseño e impresión 3D</p>
-
-        </div>
-
-
-        <!-- TRABAJO 3 -->
-        <div class="product-card">
-
-            <div class="product-image">
-                <img
-                    src="imagen/boul3d.png"
-                    alt="Figura decorativa"
-                >
-            </div>
-
-            <h3>Figura decorativa</h3>
-            <p>Impresión 3D</p>
-
-        </div>
-
-
-        <!-- =========================
-             TRABAJOS OCULTOS
-        ========================== -->
-
-        <div class="product-card extra-work">
-
-            <div class="product-image">
-                <img
-                    src="imagen/macetas-decorativas.jpg"
-                    alt="Macetas decorativas impresas en 3D"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-
-            <h3>Macetas decorativas</h3>
-            <p>Diseño e impresión 3D</p>
-
-        </div>
-
-
-        <div class="product-card extra-work">
-
-            <div class="product-image">
-                <img
-                    src="imagen/dragon3d.jfif"
-                    alt="Trabajo personalizado"
-                >
-            </div>
-
-            <h3>Dragón articulado</h3>
-            <p>Impresión 3D</p>
-
-        </div>
-
-
-        <div class="product-card extra-work">
-
-            <div class="product-image">
-                <img
-                    src="imagen/portatelefono3d.jfif"
-                    alt="Trabajo personalizado"
-                >
-            </div>
-
-            <h3>Soporte para celular</h3>
-            <p>Diseño e impresión</p>
-
-        </div>
-        <!-- TRABAJO 7 -->
-
-<div class="product-card extra-work">
-
-    <div class="product-image">
-        <img
-            src="imagen/florero3d.jpeg"
-            alt="Florero 3D"
-        >
-    </div>
-
-    <h3>Florero personalizado</h3>
-    <p>Impresión 3D</p>
-
-</div>
-
-
-<!-- TRABAJO 8 -->
-
-<div class="product-card extra-work">
-
-    <div class="product-image">
-        <img
-            src="imagen/maquillaje3d.png"
-            alt="Organizador de maquillaje 3D"
-        >
-    </div>
-
-    <h3>Organizador de maquillaje</h3>
-    <p>Diseño e impresión</p>
-
-</div>
-
-
-<!-- TRABAJO 9 -->
-
-<div class="product-card extra-work">
-
-    <div class="product-image">
-        <img
-            src="imagen/picada3d.png"
-            alt="Picada 3D"
-        >
-    </div>
-
-    <h3>Tabla para picada</h3>
-    <p>Diseño e impresión</p>
-
-</div>
-
-        <div class="product-card extra-work">
-
-            <div class="product-image">
-                <img
-                    src="imagen/lampara-impresa.jpg"
-                    alt="Lámpara decorativa impresa en 3D"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-
-            <h3>Lámpara decorativa</h3>
-            <p>Diseño e impresión 3D</p>
-
-        </div>
-
-
-        <div class="product-card extra-work">
-
-            <div class="product-image">
-                <img
-                    src="imagen/soporte-escritorio.jpg"
-                    alt="Soporte impreso en 3D para taza y auriculares, sujeto al escritorio"
-                    loading="lazy"
-                    decoding="async"
-                >
-            </div>
-
-            <h3>Soporte de escritorio</h3>
-            <p>Accesorio para taza y auriculares</p>
-
-        </div>
-
-    <!-- BOTÓN MOSTRAR MÁS -->
-
-    <div class="show-more-container">
-
-        <button id="showMoreBtn" class="btn primary">
-            Mostrar más trabajos
-        </button>
-
-    </div>
-
-</section>
-
-
-        <!-- SERVICIOS -->
-        <section id="servicios" class="section services">
-
-            <div class="section-title">
-
-                <p>¿QUÉ HACEMOS?</p>
-
-                <h2>
-                    De una idea a una <span>pieza.</span>
-                </h2>
-
-            </div>
-
-
-            <div class="service-grid">
-
-                <div class="service">
-
-                    <div class="service-number">01</div>
-
-                    <h3>Diseño</h3>
-
-                    <p>
-                        Trabajamos tu idea y preparamos el modelo
-                        para imprimirlo.
-                    </p>
-
-                </div>
-
-
-                <div class="service">
-
-                    <div class="service-number">02</div>
-
-                    <h3>Impresión</h3>
-
-                    <p>
-                        Fabricamos tu pieza utilizando impresión
-                        3D de calidad.
-                    </p>
-
-                </div>
-
-
-                <div class="service">
-
-                    <div class="service-number">03</div>
-
-                    <h3>Entrega</h3>
-
-                    <p>
-                        Preparamos el producto y coordinamos
-                        la entrega.
-                    </p>
-
-                </div>
-
-            </div>
-
         </section>
 
+        <section class="section container" id="trabajos">
+            <div class="section-heading">
+                <div><p class="eyebrow">Piezas reales, ideas propias</p><h2>Algunos de nuestros <span>trabajos.</span></h2></div>
+                <p>Explorá los proyectos y encontrá inspiración para el próximo objeto que podemos crear juntos.</p>
+            </div>
 
-        <!-- CONTACTO -->
-        <section id="contacto" class="contact">
+            <div class="filters" role="group" aria-label="Filtrar trabajos">
+                <button class="filter active" type="button" data-filter="todos" aria-pressed="true">Todos</button>
+                <button class="filter" type="button" data-filter="nuevos" aria-pressed="false">Nuevos</button>
+                <button class="filter" type="button" data-filter="decoracion" aria-pressed="false">Decoración</button>
+                <button class="filter" type="button" data-filter="accesorios" aria-pressed="false">Accesorios</button>
+                <button class="filter" type="button" data-filter="personalizados" aria-pressed="false">Personalizados</button>
+            </div>
 
-            <p>¿TENÉS UNA IDEA?</p>
+            <div class="work-grid" id="workGrid">
+                <article class="work-card" data-category="nuevos accesorios" data-new="true">
+                    <img src="imagen/accesorio-notebook.jpg" alt="Accesorio impreso en 3D colocado en una notebook" loading="lazy">
+                    <div class="card-copy"><small>Accesorios</small><h3>Accesorio para notebook</h3><p>Diseño e impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="nuevos decoracion" data-new="true">
+                    <img src="imagen/macetas-decorativas.jpg" alt="Macetas decorativas impresas en 3D" loading="lazy">
+                    <div class="card-copy"><small>Decoración</small><h3>Macetas decorativas</h3><p>Diseño e impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="nuevos decoracion" data-new="true">
+                    <img src="imagen/lampara-impresa.jpg" alt="Lámpara decorativa impresa en 3D" loading="lazy">
+                    <div class="card-copy"><small>Decoración</small><h3>Lámpara decorativa</h3><p>Diseño e impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="nuevos accesorios" data-new="true">
+                    <img src="imagen/soporte-escritorio.jpg" alt="Soporte de escritorio para taza y auriculares" loading="lazy">
+                    <div class="card-copy"><small>Accesorios</small><h3>Soporte de escritorio</h3><p>Accesorio para taza y auriculares</p></div>
+                </article>
 
-            <h2>
-                Hagámosla<br>
-                <span>real.</span>
-            </h2>
-
-            <p class="contact-text">
-                Contanos qué necesitás y te ayudamos
-                a convertirlo en una pieza.
-            </p>
-
-            <a href="https://wa.me/543468587480?text=Hola%2C%20quer%C3%ADa%20hacer%20una%20consulta%20sobre%20una%20impresi%C3%B3n%203D." class="btn primary" target="_blank">
-    Hablar por WhatsApp
-</a>
-
+                <article class="work-card" data-category="personalizados">
+                    <img src="imagen/3dps5.jpeg" alt="Figura personalizada impresa en 3D" loading="lazy">
+                    <div class="card-copy"><small>Personalizados</small><h3>Figura personalizada</h3><p>Impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="accesorios">
+                    <img src="imagen/portacable3d.png" alt="Soporte impreso en 3D" loading="lazy">
+                    <div class="card-copy"><small>Accesorios</small><h3>Soporte personalizado</h3><p>Diseño e impresión</p></div>
+                </article>
+                <article class="work-card" data-category="decoracion">
+                    <img src="imagen/boul3d.png" alt="Figura decorativa impresa en 3D" loading="lazy">
+                    <div class="card-copy"><small>Decoración</small><h3>Figura decorativa</h3><p>Impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="decoracion personalizados">
+                    <img src="imagen/maseta3d.jfif" alt="Maceta personalizada impresa en 3D" loading="lazy">
+                    <div class="card-copy"><small>Decoración</small><h3>Maceta personalizada</h3><p>Diseño e impresión</p></div>
+                </article>
+                <article class="work-card" data-category="personalizados">
+                    <img src="imagen/dragon3d.jfif" alt="Dragón articulado impreso en 3D" loading="lazy">
+                    <div class="card-copy"><small>Personalizados</small><h3>Dragón articulado</h3><p>Impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="accesorios">
+                    <img src="imagen/portatelefono3d.jfif" alt="Soporte para celular impreso en 3D" loading="lazy">
+                    <div class="card-copy"><small>Accesorios</small><h3>Soporte para celular</h3><p>Diseño e impresión</p></div>
+                </article>
+                <article class="work-card" data-category="decoracion personalizados">
+                    <img src="imagen/florero3d.jpeg" alt="Florero personalizado impreso en 3D" loading="lazy">
+                    <div class="card-copy"><small>Decoración</small><h3>Florero personalizado</h3><p>Impresión 3D</p></div>
+                </article>
+                <article class="work-card" data-category="accesorios personalizados">
+                    <img src="imagen/maquillaje3d.png" alt="Organizador de maquillaje impreso en 3D" loading="lazy">
+                    <div class="card-copy"><small>Organización</small><h3>Organizador de maquillaje</h3><p>Diseño e impresión</p></div>
+                </article>
+                <article class="work-card" data-category="personalizados">
+                    <img src="imagen/picada3d.png" alt="Tabla para picada impresa en 3D" loading="lazy">
+                    <div class="card-copy"><small>Hogar</small><h3>Tabla para picada</h3><p>Diseño e impresión</p></div>
+                </article>
+                <article class="work-card" data-category="personalizados">
+                    <img src="imagen/impresora3di.png" alt="Impresora 3D trabajando" loading="lazy">
+                    <div class="card-copy"><small>Proceso</small><h3>Impresión 3D en acción</h3><p>Del diseño a la pieza terminada</p></div>
+                </article>
+                <p class="no-results" id="noResults" hidden>No hay trabajos en esta categoría por ahora.</p>
+            </div>
+            <div class="gallery-footer"><button class="gallery-toggle" id="galleryToggle" type="button" aria-expanded="false">Mostrar más trabajos <span aria-hidden="true">↓</span></button></div>
+            <p class="gallery-count" id="galleryCount" aria-live="polite"></p>
         </section>
 
+        <section class="section services" id="servicios">
+            <div class="container">
+                <div class="section-heading">
+                    <div><p class="eyebrow">Un proceso simple</p><h2>De una idea a una <span>pieza.</span></h2></div>
+                    <p>Te acompañamos desde el primer boceto hasta coordinar la entrega.</p>
+                </div>
+                <div class="steps">
+                    <article class="step"><span class="step-number">01</span><h3>Diseño</h3><p>Trabajamos tu idea y preparamos el modelo para imprimirlo.</p></article>
+                    <article class="step"><span class="step-number">02</span><h3>Impresión</h3><p>Fabricamos tu pieza utilizando impresión 3D.</p></article>
+                    <article class="step"><span class="step-number">03</span><h3>Entrega</h3><p>Preparamos el producto y coordinamos la entrega.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="contacto">
+            <div class="contact-panel">
+                <div><p class="eyebrow">¿Tenés una idea?</p><h2>Hagámosla <span>real.</span></h2><p>Contanos qué necesitás y lo pensamos juntos.</p></div>
+                <a class="button button-primary" href="https://wa.me/543468587480?text=Hola%2C%20quer%C3%ADa%20hacer%20una%20consulta%20sobre%20una%20impresi%C3%B3n%203D." target="_blank" rel="noopener">Consultar por WhatsApp <span aria-hidden="true">↗</span></a>
+            </div>
+        </section>
     </main>
 
-
-    <!-- FOOTER -->
-    <footer>
-
-        <div class="logo">
-
-            <img src="imagen/logo.png" alt="Logo 3D TLN">
-
-            <span class="azul">3D</span>
-            <span>TLN</span>
-
+    <footer class="site-footer">
+        <div class="footer-row container">
+            <a class="brand" href="#inicio"><img src="imagen/logo.png" alt=""><span><span class="brand-mark">3D</span> TLN</span></a>
+            <p>Impresiones 3D hechas a tu medida. · © 2026 3D TLN</p>
+            <a class="back-top" href="#inicio">Volver arriba ↑</a>
         </div>
-
-        <p>
-            Impresiones 3D hechas a tu medida.
-        </p>
-
-        <p class="copyright">
-            © 2026 3D TLN
-        </p>
-
     </footer>
+    <a class="whatsapp" href="https://wa.me/543468587480?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%203D%20TLN%20y%20quer%C3%ADa%20hacer%20una%20consulta." target="_blank" rel="noopener" aria-label="Contactar por WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
 
-
-    <script src="script.js"></script>
-
-    <!-- WHATSAPP FLOTANTE -->
-
-<a href="https://wa.me/543468587480?text=Hola%2C%20vi%20la%20p%C3%A1gina%20de%203D%20TLN%20y%20quer%C3%ADa%20hacer%20una%20consulta."
-   class="whatsapp-float"
-   target="_blank"
-   aria-label="Contactar por WhatsApp">
-    <i class="fa-brands fa-whatsapp"></i>
-</a>
+    <script src="script.js" defer></script>
 </body>
 </html>

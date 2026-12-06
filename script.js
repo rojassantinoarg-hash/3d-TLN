@@ -5,9 +5,14 @@ const cards = [...document.querySelectorAll('.work-card')];
         const noResults = document.getElementById('noResults');
         const menuToggle = document.getElementById('menuToggle');
         const navLinks = document.getElementById('navLinks');
+        const heroVideo = document.querySelector('.hero-video');
         const initialCards = 4;
         let activeFilter = 'todos';
         let expanded = false;
+
+        if (heroVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            heroVideo.pause();
+        }
 
         function renderGallery() {
             const matches = cards.filter(card => {

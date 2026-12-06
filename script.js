@@ -6,9 +6,25 @@ const cards = [...document.querySelectorAll('.work-card')];
         const menuToggle = document.getElementById('menuToggle');
         const navLinks = document.getElementById('navLinks');
         const heroVideo = document.querySelector('.hero-video');
+        const whatsappNumber = '543468587480';
         const initialCards = 4;
         let activeFilter = 'todos';
         let expanded = false;
+
+        cards.forEach(card => {
+            const productName = card.querySelector('h3')?.textContent.trim();
+            const cardCopy = card.querySelector('.card-copy');
+            if (!productName || !cardCopy) return;
+
+            const inquiry = document.createElement('a');
+            const message = `Hola, quería consultar por el modelo: ${productName}.`;
+            inquiry.className = 'product-inquiry';
+            inquiry.href = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+            inquiry.target = '_blank';
+            inquiry.rel = 'noopener';
+            inquiry.innerHTML = 'Consultar este modelo <span aria-hidden="true">↗</span>';
+            cardCopy.append(inquiry);
+        });
 
         if (heroVideo && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
             heroVideo.pause();

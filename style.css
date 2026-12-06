@@ -163,6 +163,8 @@
         .card-copy small { color: var(--accent-soft); font-size: .69rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
         .card-copy h3 { margin: 5px 0 2px; font-size: 1rem; line-height: 1.35; }
         .card-copy p { margin: 0; color: var(--muted); font-size: .81rem; }
+        .product-inquiry { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 36px; margin-top: 13px; padding: 0 12px; border: 1px solid rgba(170,163,255,.3); border-radius: 9px; background: rgba(119,107,255,.1); color: var(--ink); font-size: .78rem; font-weight: 750; transition: border-color .2s, background .2s, transform .2s; }
+        .product-inquiry:hover { transform: translateY(-1px); border-color: var(--accent-soft); background: rgba(119,107,255,.2); }
         .gallery-footer { display: flex; justify-content: center; margin-top: 27px; }
         .gallery-toggle { min-width: 205px; min-height: 46px; padding-inline: 20px; border: 1px solid rgba(170,163,255,.32); border-radius: 10px; background: rgba(119,107,255,.12); color: #fff; font-weight: 750; cursor: pointer; transition: border-color .2s, background .2s, transform .2s; }
         .gallery-toggle:hover { transform: translateY(-2px); border-color: var(--accent); background: rgba(119,107,255,.22); }
